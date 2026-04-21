@@ -1,0 +1,10 @@
+runs/
+weights/
+
+*.pt
+*.pth
+
+venv/
+.env/
+.venv/
+v8_env/

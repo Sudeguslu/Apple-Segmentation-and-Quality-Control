@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['elma', 'kasa']
+
+roboflow:
+  workspace: melikes-workspace-fgr2j
+  project: elma-tespiti
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/melikes-workspace-fgr2j/elma-tespiti/dataset/3
