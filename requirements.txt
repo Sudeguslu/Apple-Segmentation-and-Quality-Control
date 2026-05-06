@@ -1,3 +1,5 @@
-torch
-torchvision
-ultralytics
+pip install ultralytics roboflow       
+pip3 install torch
+py -3.10 -m venv v8_env
+.\v8_env\Scripts\activate
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121        
